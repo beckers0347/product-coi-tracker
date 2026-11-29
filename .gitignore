@@ -1,0 +1,11 @@
+# Never commit secrets. The ops cron aborts if it finds any .env file.
+.env*
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+# Agent working folders: proposals only, applied by scripts.
+patches/
+queue/
+state/
