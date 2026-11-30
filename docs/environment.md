@@ -10,7 +10,7 @@ page says "not open yet" and the API answers 503.
 | `TURNSTILE_SITE_KEY` | Cloudflare dashboard, Turnstile, add a widget for your domain | No |
 | `TURNSTILE_SECRET_KEY` | Same widget | **Yes** |
 | `SUPABASE_URL` | Supabase project settings, API, Project URL (https) | No |
-| `SUPABASE_ANON_KEY` | Supabase project settings, API keys, the anon / publishable key | Kept server-side |
+| `SUPABASE_ANON_KEY` | Supabase, Project Settings, API Keys: the **publishable** key (`sb_publishable_...`). Older projects: the legacy `anon` key | Kept server-side |
 
 None of these use the `NEXT_PUBLIC_` prefix, so none are built into browser code. The anon key
 can only run `join_waitlist`; even so it is never sent to the browser. **The service-role key
